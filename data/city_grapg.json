@@ -1,0 +1,35 @@
+{
+  "Home": [
+    ["Mall", 4],
+    ["School", 2]
+  ],
+
+  "Mall": [
+    ["Home", 4],
+    ["Hospital", 5]
+  ],
+
+  "School": [
+    ["Home", 2],
+    ["Hospital", 8],
+    ["Office", 10]
+  ],
+
+  "Hospital": [
+    ["Mall", 5],
+    ["School", 8],
+    ["Office", 2],
+    ["Airport", 6]
+  ],
+
+  "Office": [
+    ["School", 10],
+    ["Hospital", 2],
+    ["Airport", 3]
+  ],
+
+  "Airport": [
+    ["Hospital", 6],
+    ["Office", 3]
+  ]
+}

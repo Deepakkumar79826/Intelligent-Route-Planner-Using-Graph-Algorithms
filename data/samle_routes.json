@@ -1,0 +1,16 @@
+[
+  {
+    "source": "Home",
+    "destination": "Airport"
+  },
+
+  {
+    "source": "Mall",
+    "destination": "Office"
+  },
+
+  {
+    "source": "School",
+    "destination": "Airport"
+  }
+]
